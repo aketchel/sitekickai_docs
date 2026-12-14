@@ -11,6 +11,7 @@
     * [Using your own domain](publishing/custom-domains.md)
 * [Site Care](care/README.md)
     * [Care sweeps and quality reports](care/care-sweeps-and-quality-reports.md)
+* [Workspaces, Team Access, and White-Label Branding](workspaces-and-branding/README.md)
 * [Plans and Billing](plans/README.md)
 * [Sitekick AI CMS and Studio](products/README.md)
     * [Choosing between Sitekick AI CMS and Studio](products/choosing-between-cms-and-studio.md)

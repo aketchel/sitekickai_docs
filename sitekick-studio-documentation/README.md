@@ -16,4 +16,5 @@ For shipped conversational website editing, use [Sitekick CMS](https://docs.site
 - [Reviewing Your Site](review/README.md)
 - [Publishing](publishing/README.md)
 - [Site Care](care/README.md)
+- [Workspaces, Team Access, and White-Label Branding](workspaces-and-branding/README.md)
 - [Sitekick AI CMS and Studio](products/README.md)

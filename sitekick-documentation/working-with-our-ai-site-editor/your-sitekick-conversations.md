@@ -24,7 +24,7 @@ Planning and generation use credits. Estimates are indicative; the actual reques
 
 ## Understand the context
 
-Conversations belong to the signed-in author within the current website. A conversation is not shared memory across every website or every person on your account. Load it again after returning to the website; do not assume a fresh login automatically resumes it.
+Conversations belong to the signed-in author within the current website. A conversation is not shared memory across every website or every person on your account. Load it again after returning to the website; do not assume a fresh login automatically resumes it. For agencies managing separate client workspaces, staff editor seats, and white-label client portals in Sitekick Studio, see [Workspaces, Team Access, and White-Label Branding](https://docs.sitekick.ai/studio/workspaces-and-branding).
 
 The Ask Sitekick panel shows its current context, such as a page, selected element, article or workspace section. In the panel, that context accompanies your next request. In the full conversation, name the intended page or item explicitly. Moving to another page does not retarget a task already started. Review the target shown in the proposal and saved job.
 
