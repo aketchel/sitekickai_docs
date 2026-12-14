@@ -35,10 +35,10 @@ Grant only the access needed for your task. Where your client supports scope sel
 
 | Scope | Purpose |
 | --- | --- |
-| `sites:read` | Discover authorized websites and read project, job and release information |
-| `sites:write` | Prepare and update projects and perform supported generation/editing operations |
+| `sites:read` | Discover authorized websites and read project, job, release and isolated workspace information |
+| `sites:write` | Prepare and update projects, edit isolated workspace drafts, and perform supported generation, validation, preview and review operations |
 | `sites:create` | Create a website, subject to current account eligibility and quota |
-| `sites:publish` | Carry an exact approved publication or rollback request; browser approval is still required |
+| `sites:publish` | Carry an exact browser-approved publication, workspace apply, or rollback request; browser approval is still required |
 
 Sitekick rechecks account access, website ownership and capabilities on requests; an old connection cannot override a current denial.
 
@@ -58,6 +58,9 @@ The CMS contract defines these tools. A configured service's discovery response 
 - **Apply exact approved publication or rollback:** `sitekick_release_activate`, `sitekick_release_rollback`
 - **Use reusable templates:** `sitekick_template_list`, `sitekick_template_get`, `sitekick_template_create`
 - **Select supported existing integrations:** `sitekick_binding_choices`, `sitekick_binding_enroll`
+- **Inspect isolated WordPress workspace files and status:** `sitekick_workspace_read`
+- **Plan, edit, generate, validate, preview and review isolated WordPress workspace changes:** `sitekick_workspace_write`
+- **Apply or roll back an approved isolated WordPress workspace revision:** `sitekick_workspace_apply`, `sitekick_workspace_rollback`
 
 ## Work on a draft before publishing
 
@@ -78,6 +81,19 @@ When ready to continue:
 > Load this saved project and confirm its website. Show the current revision and generation estimate. Ask before starting generation, then inspect the completed job and private preview. Stop for my browser publication approval.
 
 Existing-site capture also requires the returned owner-browser continuation and confirmation. It is not a general remote-site crawler or a full plugin/database migration tool.
+
+## Isolated WordPress sites (native workspace workflow)
+
+Websites routed to an isolated WordPress runtime use the native workspace tools instead of the legacy blueprint project and release tools. On an isolated site, only `sitekick_site_inspect`, `sitekick_workspace_read`, `sitekick_workspace_write`, `sitekick_workspace_apply`, and `sitekick_workspace_rollback` are supported; legacy `sitekick_project_*`, `sitekick_job_*`, and `sitekick_release_*` calls return `unsupported_capability`.
+
+1. **Inspect source and plan a draft (`sites:read` and `sites:write`).** Use `sitekick_site_inspect` to confirm the target `site_ref`, then call `sitekick_workspace_read` (`action: "inspect"`) to browse the paged file inventory or load selected file contents. Start a workspace project with `sitekick_workspace_write` (`action: "plan"`), and refine files, explicit change paths, or theme/plugin activation with `action: "update"`. Existing customizations are preserved by default unless explicitly scoped.
+2. **Generate, validate and preview (`sites:write`).** If using AI generation, review the returned credit estimate and pass `reviewed_estimate_hash` to `sitekick_workspace_write` (`action: "generate"`), then poll `sitekick_workspace_read` (`action: "status"`). Run `action: "validate"` and `action: "preview"`, and open the returned `review_url` in your signed-in owner browser workspace to inspect the private preview.
+3. **Prepare and approve the browser review.** Call `sitekick_workspace_write` (`action: "review"`) to bind the exact revision, file diff, and activation choices into a `review_hash`. Open `review_url` in your browser as the site owner to review and approve that exact change. Chat confirmation and OAuth consent cannot replace browser approval.
+4. **Apply or roll back with `sites:publish`.** After browser approval, call `sitekick_workspace_apply` with the exact `project_id`, `expected_revision`, `review_hash`, and an `idempotency_key`. If your current MCP connection only holds `sites:read` and `sites:write`, the server returns a standard OAuth `insufficient_scope` challenge requesting `sites:publish` so your client can prompt for publish consent and retry cleanly. To roll back an activated revision, prepare a rollback review with `sitekick_workspace_write` (`action: "review"`), approve the rollback in your browser, and call `sitekick_workspace_rollback` with `sites:publish`. Retain the exact command and `idempotency_key` if a reply is uncertain so retries reconcile idempotently.
+
+For an isolated WordPress site draft-and-review workflow, try:
+
+> Inspect my isolated Sitekick site using `sitekick_workspace_read`. Plan a small child-theme CSS update with `sitekick_workspace_write`, validate and preview it, and prepare a review. Stop and give me the `review_url` so I can approve it in my browser before you call `sitekick_workspace_apply`.
 
 ## Troubleshoot and reconnect
 
