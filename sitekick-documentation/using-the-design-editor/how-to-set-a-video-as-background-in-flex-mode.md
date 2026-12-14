@@ -1,12 +1,18 @@
 ---
-description: In this guide, you will learn how to set a video as background.
+description: >-
+  Learn how to set a video as a section or container background in the Advanced
+  editor (Elementor).
 ---
 
-# How to Set a Video as Background in Flex Mode?
+# How to Set a Video as a Section Background?
 
-If you want to give your website more character, you can set a video as background. Follow the steps below.
+You can add a looping background video to a section or container in the **Advanced editor** (Elementor).
 
-1. In the **Design Editor**, select the section you want to apply the background video to.
-2. In the **Layout** or **Style** tab, choose **Background > Video**.
-3. Paste a YouTube, Vimeo, or self-hosted video link.
-4. Set playback options (loop, mute, autoplay).
+1. From **My Websites**, click **Open workspace**, go to **Pages**, select **Open page**, and choose **Advanced editor**.
+2. Click the container or section handle at the top of the section where you want the background video.
+3. In the left panel, open the **Style** tab and expand **Background**.
+4. Under **Background Type**, choose **Video**.
+5. Paste a YouTube, Vimeo, or direct self-hosted video URL into the **Video Link** field.
+6. Configure playback options such as start/end time, **Play Once**, **Play On Mobile**, and a **Background Fallback** image for browsers that do not autoplay video.
+7. Preview desktop and mobile widths, then click **Save** or **Publish**.
+
