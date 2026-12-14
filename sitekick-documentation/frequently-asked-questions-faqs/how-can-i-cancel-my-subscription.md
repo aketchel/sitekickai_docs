@@ -1,23 +1,19 @@
 ---
 description: >-
-  In this guide, you will learn how you can manage your subscription with
-  Sitekick.
+  Learn how to cancel your Sitekick CMS subscription from your account
+  dashboard.
 ---
 
 # How can I cancel my subscription?
 
-Just like other subscriptions, you can cancel your account at anytime you'd like, to cancel simply follow the steps below.
+You can cancel your Sitekick CMS subscription at any time from your account dashboard:
 
-1. Log in to your Sitekick.ai account.
-2. Once logged in, click the **"Account"** tab on the upper left corner of the website then scroll down and click **"Cancel"**. See screenshot below.
+1. Sign in to your account at [Sitekick CMS](https://cms.sitekick.ai/).
+2. Open the **Account** menu in the top navigation bar and select **Cancel**.
+3. On the **My Memberships** page, find your active membership level and click **Cancel**.
+4. On the confirmation screen, click **Yes, cancel this membership** to confirm.
 
-<figure><img src="../.gitbook/assets/13AFF479-D5FE-4677-8667-6537C580110F_1_105_c.jpeg" alt=""><figcaption></figcaption></figure>
-
-3. You will then be redirected to a "My Memberships" page where you will then click the **"Cancel"** button leading to a confirmation page. Once you confirm the cancellation, your subscription will be fully canceled. Please refer to the images below.
-
-<figure><img src="../.gitbook/assets/07289C08-E099-4C53-B92B-2B3EF58F7678.jpeg" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/02813C4E-6F19-46E8-A178-8E1BC3D861CD.jpeg" alt=""><figcaption></figcaption></figure>
+Once confirmed, your subscription will not be billed again, and your membership will remain active through the end of your current billing period. If you decide to return later, see [I cancelled my subscription, how can I reactivate it?](i-cancelled-my-subscription-how-can-i-reactivate-it.md).
 
 
 

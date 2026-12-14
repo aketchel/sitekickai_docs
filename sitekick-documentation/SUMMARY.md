@@ -1,5 +1,6 @@
 # Table of contents
 
+* [Getting Started](getting-started/README.md)
 * [Frequently Asked Questions(FAQ's)](README.md)
   * [What does Sitekick AI do?](frequently-asked-questions-faqs/what-does-sitekick-ai-do.md)
   * [How does Sitekick work?](frequently-asked-questions-faqs/how-does-sitekick-work.md)

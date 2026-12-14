@@ -1,22 +1,24 @@
 ---
 description: >-
-  If you are having issues after connecting your domain to Sitekick AI, please
-  follow the steps below to correct resolve the issue.
+  Troubleshoot custom domain connection issues by verifying your DNS settings
+  against Your Websites and Domain Config in Sitekick CMS.
 ---
 
 # Issues Connecting Domain - Google
 
-If you're having trouble connecting your custom domain to your Sitekick website (e.g., using Google Domains), follow these steps:
+If you are having trouble connecting a custom domain registered through Google Domains (now managed by Squarespace Domains) or another registrar to your Sitekick CMS website, verify your setup with these steps:
 
-1. **Log into your domain registrar (e.g., Google Domains)**.
-2. Locate the **DNS settings** for the domain you're trying to connect.
-3. In the Sitekick dashboard, under **Site Editor → Domain Settings**, you'll see your DNS records. Copy:
-   * **A Record** pointing to Sitekick’s IP address (e.g., `76.76.21.21`)
-   * Optionally, **CNAME record** for `www` if using subdomains.
-4. Paste these values into your Google Domains DNS records section.
-5. Save and wait up to 24 hours for propagation.
+1. Sign in at [Sitekick CMS](https://cms.sitekick.ai/) and open **Your Websites**.
+2. Confirm your custom domain is added under **Add Domain** (format: `example.com`, without `http://` or `www`), then click **Domain Config** next to your website.
+3. Sign in to your domain registrar and open the **DNS settings** for your domain.
+4. Verify that you have the **A record** shown in **Domain Config**:
+   * **Type**: `A`
+   * **Host / Name**: `@` (or your subdomain prefix if connecting a subdomain)
+   * **Value / Points to**: `199.85.208.10`
+5. Save your changes and allow time for propagation. DNS propagation and automatic HTTPS/SSL setup typically complete within **15–30 minutes**, though some registrars can take up to **24 hours**.
 
 **Still not working?**
 
-* Make sure there are no conflicting records (e.g., existing A or CNAME records).
-* Contact our support team if you're stuck
+* Remove any conflicting **A**, **AAAA**, or **CNAME** records for the same host.
+* Confirm you followed the full steps in [How to Connect your Domain?](../frequently-asked-questions-faqs/how-to-connect-your-domain.md).
+* Contact our support team at [support@sitekick.ai](mailto:support@sitekick.ai) if the domain still does not resolve after 24 hours.
