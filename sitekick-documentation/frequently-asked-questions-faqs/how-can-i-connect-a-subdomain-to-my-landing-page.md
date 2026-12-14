@@ -1,46 +1,26 @@
 ---
-description: 'Note: A records are not required for subdomains.'
+description: >-
+  Connect a subdomain (such as promo.example.com) to your Sitekick CMS website
+  or landing page using the standard Your Websites verification and DNS flow.
 ---
 
 # How can I connect a subdomain to my landing page?
 
-If you want your Sitekick landing page to appear on a subdomain (like promo.yourdomain.com), here’s how to set that up:
+Yes — you can connect a subdomain (such as `promo.example.com` or `store.example.com`) to a Sitekick CMS website or landing page. Subdomains follow the exact same **Your Websites** TXT verification and DNS setup as a root domain.
 
-Log in to your domain registrar (like GoDaddy, Namecheap, etc.).
+## How subdomain setup works
 
-Go to your domain’s DNS settings.
+1. Open **Your Websites** in your Sitekick account (or go to **Domains** → **Manage domains in my account** from your workspace) and click **Add Domain** (or **Update Domain**).
+2. Enter your full subdomain without `http://`, `https://`, or `www` (for example, `promo.example.com`).
+3. Click **Get verification record** and add the 24-hour **TXT** record (`_sitekick-verification.<your-subdomain>` with value `sitekick-verification=<token>`) at your DNS provider.
+4. Return to **Your Websites** and click **Verify and connect**.
+5. Click **Domain Config** and create an **A record** for your subdomain host (for example, `promo`) pointing to `199.85.208.10`. Remove any conflicting **A** or **CNAME** records for that same subdomain host.
 
-Add a new CNAME record with the following details:
+For the complete step-by-step instructions, including TXT record details and automatic Let's Encrypt SSL provisioning, follow the canonical guide: [How to Connect your Domain?](how-to-connect-your-domain.md).
 
-Name/Host: The subdomain you want to use (e.g., promo)
+## Propagation time
 
-Type: CNAME
+DNS changes and automatic Let's Encrypt SSL certificate issuance can take **up to 24 to 48 hours** to fully propagate. Once propagation finishes, your landing page will load over HTTPS directly at your subdomain.
 
-Value/Points to: Your Sitekick-hosted URL (we’ll provide this in your dashboard or support materials)
+If verification or DNS resolution fails, see [Troubleshooting Domain Connection Issues](../i-encountered-problems-how-do-i-fix-them/issues-connecting-domain-google.md).
 
-Save the record.
-
-⚠️ Important: DNS changes can take up to 24–48 hours to fully update across the internet.
-
-Once connected, your landing page will load directly from the subdomain you’ve chosen.
-
-
-
-NOTE: Instead of `www` for the CNAME record, add the following subdomain value:
-
-
-
-**CNAME**
-
-* _Host_: store (for example). This replaces `www`.
-* _Points to_: s.multiscreensite.com
-
-After configuring the CNAME record for your subdomain, you should have the following CNAME record in your DNS settings:
-
-
-
-<figure><img src="../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
-
-Once done setting up the CNAME records, proceed to publishing your site as usual and assigning the subdomain by [following this guide](how-to-connect-your-domain.md) on how to connect your domain.
-
-_When assigning a subdomain to a site ,`www` does not need to be added, just the subdomain, for example store.domain.com._

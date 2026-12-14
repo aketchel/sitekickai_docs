@@ -74,7 +74,7 @@
     * [How to add a new language?](languages/multiple-language-feature/how-to-add-a-new-language.md)
 * [I encountered problems, how do I fix them?](i-encountered-problems-how-do-i-fix-them/README.md)
   * [Saved work and queue troubleshooting](i-encountered-problems-how-do-i-fix-them/saved-work-and-queues.md)
-  * [Issues Connecting Domain - Google](i-encountered-problems-how-do-i-fix-them/issues-connecting-domain-google.md)
+  * [Troubleshooting Domain Connection Issues](i-encountered-problems-how-do-i-fix-them/issues-connecting-domain-google.md)
 * [Website Analytics](website-analytics/README.md)
   * [Using Website Analytics](website-analytics/using-website-analytics.md)
   * [Advanced Analytics - Detailed Breakdown](website-analytics/advanced-analytics-detailed-breakdown.md)
