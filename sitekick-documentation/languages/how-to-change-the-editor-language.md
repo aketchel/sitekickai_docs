@@ -8,7 +8,7 @@ description: >-
 
 You can change the language of your **Site Editor** and **Design Editor** to work in your preferred language. Here's how:
 
-**1. Change Site Editor Language:**
+## 1. Change Site Editor Language
 
 1. Go to your **Site Editor**.
 2. Navigate to **Settings > General**.
@@ -18,7 +18,7 @@ You can change the language of your **Site Editor** and **Design Editor** to wor
 
 > This will change the language of the Site Editor interface for your site.
 
-**2. Change Design Editor Language:**
+## 2. Change Design Editor Language
 
 1. Open any page with the **Design Editor**.
 2. On the left panel, click the hamburger menu (≡) in the top-left.
