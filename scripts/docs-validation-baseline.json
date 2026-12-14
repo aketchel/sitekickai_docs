@@ -1,0 +1,19 @@
+{
+  "description": "Legacy articles that predated automated frontmatter validation. Untouched files in this list emit warnings; modifying any listed file requires adding valid YAML frontmatter with a non-empty description.",
+  "missingFrontmatterOrDescription": [
+    "sitekick-documentation/frequently-asked-questions-faqs/can-i-change-a-project-name-once-the-project-is-generated.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/can-i-edit-multiple-projects.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/does-sitekick-have-a-free-trial.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/how-does-sitekick-work.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/i-cancelled-my-subscription-how-can-i-reactivate-it.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/what-does-sitekick-ai-do.md",
+    "sitekick-documentation/frequently-asked-questions-faqs/what-does-your-paid-subscription-include.md",
+    "sitekick-documentation/languages/can-sitekick-use-any-languages-other-than-english.md",
+    "sitekick-documentation/languages/site-language-feature/how-to-configure-site-language.md",
+    "sitekick-documentation/page-seo-optimizing-your-web-pages-in-sitekick-ai/customized-domain-and-ssl-certificate.md",
+    "sitekick-documentation/page-seo-optimizing-your-web-pages-in-sitekick-ai/image-resolution-and-alt-text.md",
+    "sitekick-documentation/page-seo-optimizing-your-web-pages-in-sitekick-ai/seo-strategy-sitekick.ai-ai-seo-blog-writer.md",
+    "sitekick-documentation/page-seo-optimizing-your-web-pages-in-sitekick-ai/site-icons.md",
+    "sitekick-documentation/page-seo-optimizing-your-web-pages-in-sitekick-ai/what-is-search-engine-optimization.md"
+  ]
+}
