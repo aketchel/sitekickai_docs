@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Frequently Asked Questions(FAQ's)](README.md)
+* [Frequently Asked Questions (FAQs)](README.md)
   * [What does Sitekick AI do?](frequently-asked-questions-faqs/what-does-sitekick-ai-do.md)
   * [How does Sitekick work?](frequently-asked-questions-faqs/how-does-sitekick-work.md)
   * [Does Sitekick have a free trial?](frequently-asked-questions-faqs/does-sitekick-have-a-free-trial.md)
@@ -44,7 +44,6 @@
   * [How to Enable Local Business Schema?](using-the-design-editor/how-to-enable-local-business-schema.md)
   * [How to Add a Rule?](using-the-design-editor/how-to-add-a-rule.md)
   * [How to Create and Manage your Blog?](using-the-design-editor/how-to-create-and-manage-your-blog.md)
-  * [How to Unpublish a Site through the Site Editor?](using-the-design-editor/how-to-unpublish-a-site-through-the-site-editor.md)
   * [How to Check and Restore Previous Version of Your Website?](using-the-design-editor/how-to-check-and-restore-previous-version-of-your-website.md)
   * [Where to Manage Your Website's Privacy Settings?](using-the-design-editor/where-to-manage-your-websites-privacy-settings.md)
   * [Where to View and Manage "Form" Responses?](using-the-design-editor/where-to-view-and-manage-form-responses.md)
