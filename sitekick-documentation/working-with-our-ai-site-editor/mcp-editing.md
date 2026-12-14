@@ -58,6 +58,7 @@ The CMS contract defines these tools. A configured service's discovery response 
 - **Apply exact approved publication or rollback:** `sitekick_release_activate`, `sitekick_release_rollback`
 - **Use reusable templates:** `sitekick_template_list`, `sitekick_template_get`, `sitekick_template_create`
 - **Select supported existing integrations:** `sitekick_binding_choices`, `sitekick_binding_enroll`
+- **Run routine site maintenance:** `sitekick_maintenance_read`, `sitekick_maintenance_write`
 
 ## Work on a draft before publishing
 
@@ -78,6 +79,26 @@ When ready to continue:
 > Load this saved project and confirm its website. Show the current revision and generation estimate. Ask before starting generation, then inspect the completed job and private preview. Stop for my browser publication approval.
 
 Existing-site capture also requires the returned owner-browser continuation and confirmation. It is not a general remote-site crawler or a full plugin/database migration tool.
+
+## Routine site maintenance over MCP
+
+Two multiplexed tools support day-to-day WordPress maintenance on an authorized website without exposing raw WordPress numeric IDs or bypassing owner approval:
+
+- **`sitekick_maintenance_read`** (`sites:read`, read-only):
+  - `content_catalog` — list editable pages, posts and products with opaque `item_ref` tokens.
+  - `site_care_audit` — run bounded local static content checks (headings, alt attributes, local links, content age).
+  - `seo_inspect` — read SEO title, meta description, issues and a fresh `snapshot_token` for an `item_ref`.
+  - `editorial_plan_get` — list owned editorial plans or inspect one plan by `plan_ref` with its `plan_token` and `inventory_hash`.
+  - `business_facts_get` — read the currently approved shared business facts snapshot.
+  - `media_list` — list media library items with opaque `media_ref` tokens.
+- **`sitekick_maintenance_write`** (`sites:write`, requires `idempotency_key`):
+  - `seo_save` and `seo_undo` — save or undo revisioned SEO title/description overrides using the current `snapshot_token`.
+  - `editorial_plan_create` and `editorial_plan_revise` — create a private editorial plan or revise an owned plan using its current `plan_token`.
+  - `post_draft_create` and `post_draft_update` — create or update a WordPress `draft` post or page using its `snapshot_token`; drafts are never published live from chat.
+  - `media_generate` — queue a WordPress image generation or edit job (referencing `source_media_ref` when editing or creating a variation).
+  - `business_facts_propose` — record a pending business facts proposal and return a WordPress browser continuation URL; approved `sitekick_business_facts` are never overwritten directly from chat.
+
+Every reference token (`item_ref`, `plan_ref`, `media_ref`) is bound to the target `site_ref`. If underlying content, SEO settings or an editorial plan changes between reading and writing, Sitekick rejects the stale concurrency token with `revision_conflict` so you can re-read before retrying.
 
 ## Troubleshoot and reconnect
 

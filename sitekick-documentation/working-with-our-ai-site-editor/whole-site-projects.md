@@ -43,4 +43,4 @@ For release rollback, enter the **Previously published release ID**, choose **Re
 
 See [Saved work and queue troubleshooting](../i-encountered-problems-how-do-i-fix-them/saved-work-and-queues.md) before submitting another generation request.
 
-To work from ChatGPT or another compatible assistant, follow [Connect and edit through MCP](mcp-editing.md). The website-editing connection is separate from the read-only documentation MCP; saved projects and generated content still need their page/preview status checked before publication review.
+To work from ChatGPT or another compatible assistant, follow [Connect and edit through MCP](mcp-editing.md). The website-editing connection is separate from the read-only documentation MCP; saved projects and generated content still need their page/preview status checked before publication review, and routine SEO, site care, editorial planning, draft and business-facts maintenance tools keep publishing and fact approval in WordPress.
