@@ -1,0 +1,23 @@
+name: Docs Lint
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  lint-docs:
+    name: Validate documentation freshness and links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run docs freshness and link check
+        run: node scripts/lint-docs.mjs

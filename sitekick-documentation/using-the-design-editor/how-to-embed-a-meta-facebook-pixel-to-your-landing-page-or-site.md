@@ -1,21 +1,25 @@
 ---
 description: >-
-  In this guide, you will learn how to add or imbed Facebook Pixel into your
-  landing page.
+  Learn how to create a Meta (Facebook) Pixel in Meta Events Manager and embed
+  it in your Sitekick CMS website using WordPress or the Advanced editor
+  (Elementor).
 ---
 
 # How to embed a Meta (Facebook) Pixel to your Landing Page or Site
 
-You can add Facebook Tracking Pixels to your responsive site to track events. Create your Facebook Tracking Pixel code in the [Facebook Pixel tab](https://www.facebook.com/business/url/?href=https%3A%2F%2Fwww.facebook.com%2Fads%2Fmanager%2Fpixel%2Ffacebook_pixel\&cmsid=952192354843755\&creative=link\&creative_detail=advertiser-help-center\&create_type\&destination_cms_id\&orig_http_referrer=https%3A%2F%2Fhelp.dudamobile.com%2Fhc%2Fen-us%2Farticles%2F221092607-How-to-track-Contact-Form-conversions).
+You can add a Meta (Facebook) Pixel to your Sitekick CMS website to measure visitor behavior, conversions, and ad performance.
 
-#### Add Facebook Tracking Pixel
+## 1. Create your Meta Pixel
 
-To embed a Facebook Pixel:
+1. Open [Meta Events Manager](https://business.facebook.com/events_manager2) and sign in to your Meta Business account.
+2. Select **Connect Data Sources**, choose **Web**, and create or select your dataset/pixel.
+3. Choose **Install code manually** and copy the full Meta Pixel base code snippet (or note your Pixel ID if using a WordPress integration plugin).
 
-1. **Generate your Facebook Pixel** from your Meta Ads Manager.
-2. **Copy the full script** provided by Facebook.
-3. In the **Site Editor**, go to the **Insert HTML Snippet** menu.
-4. Paste your Facebook Pixel code in the appropriate section (usually the `<head>` or `<body>` area).
-5. Save and publish the site.
+## 2. Embed the pixel in Sitekick CMS
 
-This allows you to track visitor behavior, conversions, and ad performance across your site.
+1. Open **My Websites** and click **Open workspace** for your site.
+2. Choose one of the following methods depending on your installed WordPress tools and permissions:
+   * **Site-wide via Advanced WordPress tools (recommended):** Open **Advanced WordPress tools** (below **Ask Sitekick** in the top bar) and add the Meta Pixel base code to the site `<head>` using your header/footer code-snippet tool, Elementor **Custom Code** (when available), or Meta's official WordPress integration.
+   * **Single page via Advanced editor (Elementor):** Open **Pages**, choose **Open page**, and select **Advanced editor**. Drag an **HTML** widget onto the page, paste the Meta Pixel snippet, and save/publish the page.
+3. Visit your live website and confirm events are firing using **Test Events** in [Meta Events Manager](https://business.facebook.com/events_manager2).
+
