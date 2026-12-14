@@ -1,8 +1,11 @@
 ---
 description: In this guide, you will learn how to save a custom color in Design Editor.
+status: legacy
 ---
 
 # How to Save a Custom Color?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 If you want to save a custom color so you can reuse it across your site, follow these simple steps.
 

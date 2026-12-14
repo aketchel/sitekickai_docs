@@ -2,9 +2,12 @@
 description: >-
   In this guide, you will learn how to update your contact information such as
   phone number, email and socials using the Design Editor.
+status: legacy
 ---
 
 # How to Update your Contact Information
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 1. Open the **Design Editor** from the **Site Editor**.
 2. Navigate to the page where your contact info is displayed (typically the homepage or contact page).

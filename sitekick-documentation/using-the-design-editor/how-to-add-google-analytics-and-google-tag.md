@@ -2,9 +2,12 @@
 description: >-
   In this guide, you will learn how to add useful Google Tools such as Google
   Analytics and Google Tag on your website using Advanced Editor.
+status: legacy
 ---
 
 # How to Add Google Analytics & Google Tag?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 1. In the **Site Editor**, go to **Analytics > Google Analytics**.
 2. Enter your **Google Analytics Measurement ID** (e.g., `G-XXXXXXX`).
