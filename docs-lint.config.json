@@ -1,0 +1,69 @@
+{
+  "contentRoots": [
+    {
+      "dir": "sitekick-documentation",
+      "summary": "SUMMARY.md"
+    },
+    {
+      "dir": "sitekick-studio-documentation",
+      "summary": "SUMMARY.md"
+    }
+  ],
+  "allowedEmailDomains": [
+    "sitekick.ai",
+    "example.com",
+    "example.org"
+  ],
+  "blockedEmailDomains": [
+    "gmail.com",
+    "googlemail.com",
+    "yahoo.com",
+    "ymail.com",
+    "hotmail.com",
+    "outlook.com",
+    "live.com",
+    "icloud.com",
+    "me.com",
+    "aol.com",
+    "protonmail.com",
+    "proton.me"
+  ],
+  "denylist": [
+    {
+      "id": "staging-domain",
+      "pattern": "dev\\.sitekick\\.ai",
+      "flags": "i",
+      "message": "Staging host dev.sitekick.ai must not appear in public docs."
+    },
+    {
+      "id": "legacy-duda-cname",
+      "pattern": "s\\.multiscreensite\\.com",
+      "flags": "i",
+      "message": "Legacy Duda CNAME target s.multiscreensite.com must not appear in docs."
+    },
+    {
+      "id": "legacy-vercel-ip",
+      "pattern": "\\b76\\.76\\.21\\.21\\b",
+      "flags": "",
+      "message": "Legacy Vercel IP 76.76.21.21 conflicts with CMS Domain Config (199.85.208.10)."
+    },
+    {
+      "id": "legacy-editor-label",
+      "pattern": "legacy Sitekick editor",
+      "flags": "i",
+      "message": "Do not label Sitekick CMS as the 'legacy Sitekick editor'."
+    },
+    {
+      "id": "no-free-trial-contradiction",
+      "pattern": "do not offer a free trial",
+      "flags": "i",
+      "message": "Contradicts storefront free preview and $1 7-day monthly CMS trial."
+    },
+    {
+      "id": "external-googleusercontent-image",
+      "pattern": "lh\\d+\\.googleusercontent\\.com",
+      "flags": "i",
+      "message": "External googleusercontent.com image links are forbidden; use local assets or text steps."
+    }
+  ]
+}

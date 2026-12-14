@@ -18,6 +18,6 @@ This section walks the full path in order:
 2. [What happens after you submit a brief](what-happens-after-your-brief.md) —
    how Studio turns your brief into a first draft you can review.
 
-If you already have a site in the legacy Sitekick editor and are thinking
+If you already have a site in Sitekick CMS and are thinking
 about Studio, start with
 [Choosing between Sitekick AI CMS and Studio](../products/choosing-between-cms-and-studio.md).

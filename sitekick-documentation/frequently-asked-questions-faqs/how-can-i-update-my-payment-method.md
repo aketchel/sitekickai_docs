@@ -1,18 +1,15 @@
 ---
-description: In this guide, you will learn how to update your payment method in two ways.
+description: Learn how to update your billing details and payment method in your Sitekick CMS account dashboard.
 ---
 
 # How can I update my payment method?
 
-If you wish to update your payment method, you can do so easily from your Account dashboard.
+You can update your billing address and payment method at any time from your Sitekick CMS account dashboard:
 
+1. Sign in to your account at [Sitekick CMS](https://cms.sitekick.ai/).
+2. Open the **Account** menu in the top navigation bar and select **Billing**.
+3. Review your current plan and next billing date under **Account Information**.
+4. Enter your updated **Billing Address** and **Payment Information** (card number, expiration date, and security code).
+5. Click **Update** to save your new payment method.
 
-
-1. &#x20;Login to your Sitekick.ai account.
-2. &#x20;Once logged in, click the "**Account"** tab on the upper left corner of the page, then click **"Billing"** on the drop-down menu. Please see the screenshot below for reference.
-
-<figure><img src="../.gitbook/assets/1CA8425D-8D61-42F3-8607-89348DA9DEB0.jpeg" alt=""><figcaption></figcaption></figure>
-
-3. &#x20;Once on the **"Billing"** page simply fill in your updated payment method and click the **"Update"** button. Refer to the images below.
-
-<figure><img src="../.gitbook/assets/4F81FF71-8926-4E39-9920-BC4E726CD036.jpeg" alt=""><figcaption></figcaption></figure>
+Your updated payment method will be used for future renewals and any pending payment retries. If you run into an issue updating your card, contact [support@sitekick.ai](mailto:support@sitekick.ai).
