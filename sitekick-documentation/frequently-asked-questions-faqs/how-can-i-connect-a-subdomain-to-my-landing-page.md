@@ -30,7 +30,7 @@ NOTE: Instead of `www` for the CNAME record, add the following subdomain value:
 
 
 
-**CNAME**
+## CNAME
 
 * _Host_: store (for example). This replaces `www`.
 * _Points to_: s.multiscreensite.com

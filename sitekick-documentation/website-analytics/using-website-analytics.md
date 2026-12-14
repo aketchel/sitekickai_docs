@@ -4,7 +4,7 @@ description: 'You can access the website analytics by following the guide below:
 
 # Using Website Analytics
 
-**Using Website Analytics**
+## Using Website Analytics
 
 Sitekick integrates Google Analytics through the **Analytics Setup tab** in your **Site Editor**. Here's how to get started:
 

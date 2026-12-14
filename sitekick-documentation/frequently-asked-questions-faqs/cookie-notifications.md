@@ -13,13 +13,13 @@ You don’t need to install anything, it’s already set up for you.
 
 Just follow these steps to complete the setup:
 
-**Step 1: Open "Cookies Setup"**
+## Step 1: Open "Cookies Setup"
 
 1. Log in to your Sitekick AI Site Editor Dashboard
 2. Go to the "Privacy" tab in the sidebar
 3. Click “Start Wizard”
 
-**Step 2: Follow the guided setup**
+## Step 2: Follow the guided setup
 
 The setup guide will ask questions like:
 
@@ -42,10 +42,10 @@ Always check your country’s legal requirements on cookie notifications, consen
 
 💡 **TIP:** You can customize your banner under "Cookies Setup" > Cookie Banner to match your site's style and tone.
 
-**Warning**
+## Warning
 
 Disabling tracking cookies will stop stats collection for your site, as well as any tracking code you have added (for example, Facebook tracking pixels).
 
-**Note**
+## Note
 
 Check the legal requirements in the country of your target audience regarding cookie notifications, the form of the notification, and relevant links to add to the text of the notification.

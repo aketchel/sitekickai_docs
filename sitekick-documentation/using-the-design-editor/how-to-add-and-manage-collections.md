@@ -6,13 +6,13 @@ description: >-
 
 # How to Add and Manage Collections?
 
-#### 📌 How to Add and Manage Collections
+## 📌 How to Add and Manage Collections
 
 Collections allow you to display a group of similar items—like services, team members, products, or testimonials—in a dynamic layout. Here’s how to create and manage them:
 
 ***
 
-**✅ What Is a Collection?**
+### ✅ What Is a Collection?
 
 A **Collection** is a set of reusable content entries that can be added to a section of your site. Each entry includes text, images, and links that you can customize. Common examples include:
 
@@ -24,7 +24,7 @@ A **Collection** is a set of reusable content entries that can be added to a sec
 
 ***
 
-**🛠️ How to Add a Collection to Your Page**
+### 🛠️ How to Add a Collection to Your Page
 
 1. **Log into the Site Editor** from your dashboard.
 2. Go to the page where you want to insert the Collection.
@@ -36,7 +36,7 @@ A **Collection** is a set of reusable content entries that can be added to a sec
 
 ***
 
-**➕ How to Add Items to a Collection**
+### ➕ How to Add Items to a Collection
 
 1. In the **Site Editor**, click **Collections** in the sidebar.
 2. Choose the Collection type (e.g., Testimonials, Projects, Services).
@@ -52,7 +52,7 @@ Once saved, it will automatically appear on all pages where that Collection is d
 
 ***
 
-**✏️ How to Edit or Remove a Collection Item**
+### ✏️ How to Edit or Remove a Collection Item
 
 1. Go to the **Collections** tab in the Site Editor.
 2. Click the item you want to edit.
@@ -61,7 +61,7 @@ Once saved, it will automatically appear on all pages where that Collection is d
 
 ***
 
-**🔁 Collection Items Not Updating?**
+### 🔁 Collection Items Not Updating?
 
 If you’ve added or edited a Collection item and don’t see changes:
 
