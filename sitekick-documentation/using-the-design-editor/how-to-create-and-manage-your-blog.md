@@ -2,9 +2,12 @@
 description: >-
   In this page, you will learn how to create and manage your blog in the Site
   Editor.
+status: legacy
 ---
 
 # How to Create and Manage your Blog?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 To create and manage your blog:
 

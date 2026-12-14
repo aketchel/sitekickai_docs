@@ -2,9 +2,12 @@
 description: >-
   In this guide, you will learn about Advanced Grids and how to add them to your
   site.
+status: legacy
 ---
 
 # How to Add an Advanced Grid?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 Advanced grids allow you to place elements in a freestyle composition without an automatic layout. Below are the steps on how to add an Advanced Grid.&#x20;
 

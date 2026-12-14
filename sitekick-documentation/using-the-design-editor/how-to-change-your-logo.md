@@ -2,9 +2,13 @@
 description: >-
   In this guide, you will learn how to change the logo on your website using the
   Desig Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/how-can-i-change-the-logos-images-on-the-page.md
 ---
 
 # How to Change your Logo
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [How Can I Change the Logos/Images on the Page?](../working-with-our-ai-site-editor/how-can-i-change-the-logos-images-on-the-page.md).
 
 1. Log in to your **Site Editor**.
 2. Navigate to the website you want to edit.

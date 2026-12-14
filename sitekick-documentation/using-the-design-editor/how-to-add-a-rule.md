@@ -2,9 +2,12 @@
 description: >-
   In this guide, you will learn how to add rules on your website using the
   Advanced Editor
+status: legacy
 ---
 
 # How to Add a Rule?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 To add a rule for your website, here the simple steps you can follow.
 

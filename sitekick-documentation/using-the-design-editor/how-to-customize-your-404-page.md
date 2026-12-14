@@ -2,9 +2,12 @@
 description: >-
   In this guide, you will learn how to customize your 404 page using the Site
   Editor.
+status: legacy
 ---
 
 # How to Customize Your 404 Page?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 Below are the steps to customize the 404 page on your website.
 
