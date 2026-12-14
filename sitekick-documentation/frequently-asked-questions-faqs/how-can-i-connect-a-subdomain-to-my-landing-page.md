@@ -24,23 +24,6 @@ Save the record.
 
 Once connected, your landing page will load directly from the subdomain you’ve chosen.
 
+Once done setting up the CNAME record, proceed to publishing your site as usual and assigning the subdomain by [following this guide](how-to-connect-your-domain.md) on how to connect your domain.
 
-
-NOTE: Instead of `www` for the CNAME record, add the following subdomain value:
-
-
-
-**CNAME**
-
-* _Host_: store (for example). This replaces `www`.
-* _Points to_: s.multiscreensite.com
-
-After configuring the CNAME record for your subdomain, you should have the following CNAME record in your DNS settings:
-
-
-
-<figure><img src="../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
-
-Once done setting up the CNAME records, proceed to publishing your site as usual and assigning the subdomain by [following this guide](how-to-connect-your-domain.md) on how to connect your domain.
-
-_When assigning a subdomain to a site ,`www` does not need to be added, just the subdomain, for example store.domain.com._
+_When assigning a subdomain to a site, `www` does not need to be added—just the subdomain, for example `promo.yourdomain.com`._
