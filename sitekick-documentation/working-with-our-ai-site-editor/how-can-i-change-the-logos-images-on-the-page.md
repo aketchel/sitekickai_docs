@@ -2,9 +2,13 @@
 description: >-
   In this guide, you will learn how change logos/images in your website using
   the Design Editor.
+lifecycle: legacy
+replacement_url: https://docs.sitekick.ai/working-with-our-ai-site-editor/review-publish-and-recover
 ---
 
 # How Can I Change the Logos/Images on the Page?
+
+> **Legacy documentation:** This article describes the legacy Design Editor interface and does not reflect the current Sitekick CMS workspace. For the current visual editing, image replacement, and theme logo workflow, see [Review, publish and recover changes](review-publish-and-recover.md).
 
 You can easily swap out logos or images directly in the Design Editor. Here's how:
 
