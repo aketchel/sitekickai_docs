@@ -16,6 +16,8 @@ Each product has its own `README.md` landing page and `SUMMARY.md` navigation tr
 - Keep relative article links within their product content root. Use canonical `https://docs.sitekick.ai/` URLs for links between products.
 - Preserve existing public URLs where possible. Coordinate any URL changes with the website's routing and migration mappings.
 - Follow the existing Markdown and GitBook-compatible schemas and block structure. Do not introduce blocks that the Sitekick renderer cannot handle.
+- Use standard Markdown image syntax (`![Descriptive alt text](path)`) with concise, specific `alt` text for every informative screenshot or diagram (WCAG 2.2 1.1.1). Describe the UI controls and highlighted actions needed to follow the step; for dense editor screenshots, pair a brief identifying `alt` with complete step instructions in the adjacent text. Do not leave `alt` empty, do not use filenames (such as `image (207).png`) or generic labels (such as `image` or `screenshot`), and do not add `title` attributes that duplicate `alt` text. URL-encode spaces and parentheses in Markdown image paths (for example, `../.gitbook/assets/image%20%28207%29.png`).
+- For purely decorative images that assistive technology should ignore, opt in explicitly using a raw `<img>` tag with `data-decorative="true"` (for example, `<img src="../.gitbook/assets/divider.png" data-decorative="true">`). The Sitekick sync pipeline outputs `alt=""` with no `title` attribute (WCAG Technique H67) and suppresses the `missing-alt` report warning.
 - Preserve existing `gitbook-docs.yaml`, `.gitbook/`, and other sync metadata until the integration is explicitly retired. Moving away from GitBook does not itself authorize deleting that metadata.
 
 ## Review and publishing

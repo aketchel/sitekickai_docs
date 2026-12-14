@@ -39,7 +39,7 @@ After configuring the CNAME record for your subdomain, you should have the follo
 
 
 
-<figure><img src="../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
+![DNS settings table showing a CNAME record with Name set to store and Value set to s.multiscreensite.com.](../.gitbook/assets/image%20%28226%29.png)
 
 Once done setting up the CNAME records, proceed to publishing your site as usual and assigning the subdomain by [following this guide](how-to-connect-your-domain.md) on how to connect your domain.
 
