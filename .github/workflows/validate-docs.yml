@@ -1,0 +1,38 @@
+name: Validate Documentation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate docs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run documentation validator
+        env:
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$PR_BASE_SHA" ]; then
+            node scripts/validate-docs.mjs --base "$PR_BASE_SHA"
+          else
+            node scripts/validate-docs.mjs
+          fi
+
+      - name: Run validator self-tests
+        run: node --test scripts/validate-docs.test.mjs
