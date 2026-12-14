@@ -6,6 +6,7 @@
   * [Does Sitekick have a free trial?](frequently-asked-questions-faqs/does-sitekick-have-a-free-trial.md)
   * [What does your paid subscription include?](frequently-asked-questions-faqs/what-does-your-paid-subscription-include.md)
   * [Can I Edit Multiple Projects?](frequently-asked-questions-faqs/can-i-edit-multiple-projects.md)
+  * [Managing Multiple Client Websites](frequently-asked-questions-faqs/managing-multiple-client-websites.md)
   * [How to Connect your Domain?](frequently-asked-questions-faqs/how-to-connect-your-domain.md)
   * [Can I Change a Project Name Once The Project is Generated?](frequently-asked-questions-faqs/can-i-change-a-project-name-once-the-project-is-generated.md)
   * [I forgot my password and can’t log in, how do I reset my password?](frequently-asked-questions-faqs/i-forgot-my-password-and-cant-log-in-how-do-i-reset-my-password.md)
@@ -86,4 +87,3 @@
   * [Image Resolution and Alt Text](page-seo-optimizing-your-web-pages-in-sitekick-ai/image-resolution-and-alt-text.md)
   * [Customized Domain and SSL Certificate](page-seo-optimizing-your-web-pages-in-sitekick-ai/customized-domain-and-ssl-certificate.md)
   * [Site Icons](page-seo-optimizing-your-web-pages-in-sitekick-ai/site-icons.md)
-  * [SEO Strategy - Sitekick.ai AI SEO Blog writer](page-seo-optimizing-your-web-pages-in-sitekick-ai/seo-strategy-sitekick.ai-ai-seo-blog-writer.md)
