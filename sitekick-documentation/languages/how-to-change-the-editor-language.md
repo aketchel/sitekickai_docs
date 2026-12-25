@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to change the language in your Site Editor
   and Design Editor.
+status: legacy
+superseded_by: ./site-language-feature/how-to-configure-site-language.md
 ---
 
 # How to Change the Editor Language?

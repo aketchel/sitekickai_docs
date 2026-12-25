@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to update your contact information such as
   phone number, email and socials using the Design Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 ---
 
 # How to Update your Contact Information

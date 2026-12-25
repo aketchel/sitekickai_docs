@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to add widgets and elements for Flex Mode.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add Flex Element Widgets?

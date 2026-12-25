@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to change the navigation bar design for the
   website using the Design Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 ---
 
 # How to Change the Navigation Bar Design?

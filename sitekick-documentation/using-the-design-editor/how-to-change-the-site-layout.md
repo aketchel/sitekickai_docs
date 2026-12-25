@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to change the website's layout using Design
   Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Change the Site Layout?

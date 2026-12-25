@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to change a logo/image on your website using
   Image picker from the Design Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/how-can-i-change-the-logos-images-on-the-page.md
 ---
 
 # How to Change a Logo/Image Using Image Picker?

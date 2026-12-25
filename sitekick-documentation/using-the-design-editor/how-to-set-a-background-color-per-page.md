@@ -2,6 +2,8 @@
 description: >-
   In this guide you will learn how to set a background/color per page using the
   Site Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 ---
 
 # How to Set a Background/Color per Page?

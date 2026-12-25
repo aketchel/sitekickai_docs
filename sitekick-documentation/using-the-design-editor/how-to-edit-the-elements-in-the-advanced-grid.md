@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to edit the elements in the Advanced Grid.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Edit the Elements in the Advanced Grid?

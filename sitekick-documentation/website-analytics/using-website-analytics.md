@@ -1,5 +1,6 @@
 ---
 description: 'You can access the website analytics by following the guide below:'
+status: legacy
 ---
 
 # Using Website Analytics

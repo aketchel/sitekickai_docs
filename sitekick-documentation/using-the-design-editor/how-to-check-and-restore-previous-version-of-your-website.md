@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to check and restore the previous version/s
   of your website.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/review-publish-and-recover.md
 ---
 
 # How to Check and Restore Previous Version of Your Website?

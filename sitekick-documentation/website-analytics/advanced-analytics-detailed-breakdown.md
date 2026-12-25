@@ -3,6 +3,7 @@ description: >-
   Website Analytics can give you a detailed breakdown of your Website Traffic by
   category such as Date, Content Date, Engagement, Traffic Sources, Device used,
   and GeoLocation of Visitors.
+status: legacy
 ---
 
 # Advanced Analytics - Detailed Breakdown

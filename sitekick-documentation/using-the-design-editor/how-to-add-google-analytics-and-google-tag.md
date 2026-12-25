@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to add useful Google Tools such as Google
   Analytics and Google Tag on your website using Advanced Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add Google Analytics & Google Tag?

@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to unpublish a site using the Site Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/how-to-publish-and-unpublish-a-site-through-the-site-editor.md
 ---
 
 # How to Unpublish a Site through the Site Editor?

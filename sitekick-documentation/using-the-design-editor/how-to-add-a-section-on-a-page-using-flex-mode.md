@@ -2,6 +2,8 @@
 description: >-
   In this guide you will learn how to add a new section on a page using Advanced
   Editor's Flex Mode.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add a Section on a Page Using Flex Mode?

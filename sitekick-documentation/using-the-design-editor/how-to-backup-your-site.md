@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to backup your website.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/review-publish-and-recover.md
 ---
 
 # How to Backup Your Site?

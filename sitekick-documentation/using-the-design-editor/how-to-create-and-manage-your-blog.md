@@ -2,6 +2,8 @@
 description: >-
   In this page, you will learn how to create and manage your blog in the Site
   Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Create and Manage your Blog?

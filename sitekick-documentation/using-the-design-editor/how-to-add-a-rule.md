@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to add rules on your website using the
   Advanced Editor
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add a Rule?

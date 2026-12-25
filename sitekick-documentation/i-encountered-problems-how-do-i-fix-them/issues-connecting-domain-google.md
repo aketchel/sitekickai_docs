@@ -2,6 +2,8 @@
 description: >-
   If you are having issues after connecting your domain to Sitekick AI, please
   follow the steps below to correct resolve the issue.
+status: legacy
+superseded_by: ../frequently-asked-questions-faqs/how-to-connect-your-domain.md
 ---
 
 # Issues Connecting Domain - Google

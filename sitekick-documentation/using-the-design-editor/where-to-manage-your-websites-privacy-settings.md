@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn where to manage the privacy settings of your
   website.
+status: legacy
+superseded_by: ../frequently-asked-questions-faqs/adding-a-privacy-policy-page.md
 ---
 
 # Where to Manage Your Website's Privacy Settings?

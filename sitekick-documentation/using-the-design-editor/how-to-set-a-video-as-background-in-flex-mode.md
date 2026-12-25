@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to set a video as background.
+status: legacy
+superseded_by: ../frequently-asked-questions-faqs/can-i-add-videos-to-my-sitekick-ai-website-or-landing-page.md
 ---
 
 # How to Set a Video as Background in Flex Mode?

@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to create contact forms on your website to
   collect names, emails and even phone numbers.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Edit Forms on the Site?
