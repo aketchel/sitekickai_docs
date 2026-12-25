@@ -37,7 +37,7 @@ Open **Activity** or the page's **History** to find the saved job and its availa
 - **Stop generation** stops or requests cancellation of work; it does not reverse edits already approved or erase usage already incurred.
 - Whole-site **Review rollback** selects a previously published release and requires a new exact review and approval. It is distinct from undoing one page revision.
 
-These controls are not a universal backup of plugins, orders, form submissions, DNS or every later edit. If a restore is blocked by newer work, keep the current state and ask support to help reconcile it. Do not repeatedly force a stale revision.
+Page undo and release rollback do not replace full-site backups of plugins, WooCommerce orders, form submissions, or full WordPress database state. For full-site protection and recovery, open **Your Websites → Care & review → Backups & restore** to manage automated daily backups, create an on-demand **Back up now** checkpoint, download a SHA-256 verified archive, or run a one-click restore (which automatically saves a pre-restore safety snapshot first). DNS record backups and cross-host migrations remain separate. See [How to Backup and Restore Your Site](../using-the-design-editor/how-to-backup-your-site.md) for retention windows and step-by-step instructions.
 
 ## Open the advanced tools
 
