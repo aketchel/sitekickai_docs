@@ -7,24 +7,21 @@ description: >-
 
 # Local Business Schema
 
-Local Business Schema was created by Search Engines to better understand and display data to the public. Schema is important as this shares data that is important for ranking such as:
+Local Business Schema is structured JSON-LD data that helps search engines understand and display key details about your business, including:
 
-* Business Type/Industry
-* Name of your business
-* Business Address
-* Business Contact Information
-* Business Logo
+* Business Type / Industry (for example, `LocalBusiness`, `Restaurant`, `Dentist`, `ProfessionalService`)
+* Business Name and Description
+* Business Address and Contact Information (phone, email, website URL)
+* Business Logo / Image URL
+* Opening Hours and Social Profiles
 
-Such are only examples of information that is available in the schema.&#x20;
+In Sitekick, you can configure and preview your site's **Local Business JSON-LD schema** directly from the workspace:
 
-In Sitekick AI you have the option to manage your Local Business Schema in your Site Editor:
+1. Open the **Sitekick Workspace** and go to **Growth → SEO**.
+2. Scroll to the **Local Business Schema (JSON-LD)** section.
+3. Enable **Output Local Business JSON-LD schema**, choose your business type, and fill in your business name, phone number, address, and opening hours.
+4. Click **Save schema**. Sitekick outputs valid `application/ld+json` markup in your site's `<head>` and records an undo snapshot so you can roll back changes at any time.
 
-Schema markup tells Google what your business does. Sitekick automatically:
+From **Growth → SEO**, you can also manage per-page **Search appearance** overrides (SEO title, meta description, canonical URL, robots directives, and OpenGraph tags) and your site's **301 Redirects** table.
 
-* Adds LocalBusiness Schema for your industry
-* Includes business name, phone number, address, and hours
-
-You can customize this via:\
-**Site Editor → SEO Settings → Local Schema**
-
-This helps you appear in the “Local Pack” on Google Maps.
+This structured data helps search engines accurately index your business for local search results and Google Maps.
