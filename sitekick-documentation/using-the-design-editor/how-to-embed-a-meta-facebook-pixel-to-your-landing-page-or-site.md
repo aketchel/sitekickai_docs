@@ -6,16 +6,18 @@ description: >-
 
 # How to embed a Meta (Facebook) Pixel to your Landing Page or Site
 
-You can add Facebook Tracking Pixels to your responsive site to track events. Create your Facebook Tracking Pixel code in the [Facebook Pixel tab](https://www.facebook.com/business/url/?href=https%3A%2F%2Fwww.facebook.com%2Fads%2Fmanager%2Fpixel%2Ffacebook_pixel\&cmsid=952192354843755\&creative=link\&creative_detail=advertiser-help-center\&create_type\&destination_cms_id\&orig_http_referrer=https%3A%2F%2Fhelp.dudamobile.com%2Fhc%2Fen-us%2Farticles%2F221092607-How-to-track-Contact-Form-conversions).
+You can connect a **Meta (Facebook) Pixel** directly in the Sitekick Workspace to track pageviews, conversions, and ad performance without pasting raw JavaScript snippets.
 
-#### Add Facebook Tracking Pixel
+#### Add Meta Pixel in Sitekick Workspace
 
-To embed a Facebook Pixel:
+1. Copy your numeric **Meta Pixel ID** (8–20 digits) from **Meta Events Manager**.
+2. Open the **Sitekick Workspace** and go to **Business → Connected tools**.
+3. In the **Analytics & Tracking Pixels** card, paste your ID into the **Meta Pixel ID** field.
+4. Leave **Respect Cookie Notice consent** enabled if you use the **Cookie Notice** plugin and want the pixel to load only after cookie consent is granted.
+5. Click **Preview tags** to verify the output, then click **Save tracking settings**.
 
-1. **Generate your Facebook Pixel** from your Meta Ads Manager.
-2. **Copy the full script** provided by Facebook.
-3. In the **Site Editor**, go to the **Insert HTML Snippet** menu.
-4. Paste your Facebook Pixel code in the appropriate section (usually the `<head>` or `<body>` area).
-5. Save and publish the site.
+_Notes:_
 
-This allows you to track visitor behavior, conversions, and ad performance across your site.
+* If the **Official Facebook Pixel** plugin is already active and configured on your site, Sitekick automatically suppresses duplicate Meta Pixel output.
+* You can click **Undo last change** in the **Analytics & Tracking Pixels** card to roll back your previous pixel configuration.
+* For custom conversion event scripts beyond the base Meta Pixel, you can still use **Insert HTML Snippet** in WordPress Admin.
