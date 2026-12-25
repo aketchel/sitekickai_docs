@@ -1,21 +1,30 @@
 ---
 description: >-
-  In this guide, you will learn how to add or imbed Facebook Pixel into your
-  landing page.
+  Learn how to connect a Meta (Facebook) Pixel to your Sitekick Studio or
+  Sitekick CMS website using native analytics settings.
 ---
 
-# How to embed a Meta (Facebook) Pixel to your Landing Page or Site
+# How to Embed a Meta (Facebook) Pixel on Your Site
 
-You can add Facebook Tracking Pixels to your responsive site to track events. Create your Facebook Tracking Pixel code in the [Facebook Pixel tab](https://www.facebook.com/business/url/?href=https%3A%2F%2Fwww.facebook.com%2Fads%2Fmanager%2Fpixel%2Ffacebook_pixel\&cmsid=952192354843755\&creative=link\&creative_detail=advertiser-help-center\&create_type\&destination_cms_id\&orig_http_referrer=https%3A%2F%2Fhelp.dudamobile.com%2Fhc%2Fen-us%2Farticles%2F221092607-How-to-track-Contact-Form-conversions).
+You can connect a **Meta Pixel** natively in **Sitekick Studio** or **Sitekick CMS** using your numeric Pixel ID from Meta Events Manager.
 
-#### Add Facebook Tracking Pixel
+## Connect Meta Pixel in Sitekick Studio
 
-To embed a Facebook Pixel:
+1. Copy your **Pixel ID** (5–20 digits) from **Meta Events Manager**.
+2. Open your project in **Sitekick Studio** and go to the **Edit** tab.
+3. Expand **Analytics & Custom Code**.
+4. Under **Marketing Integrations → Meta Pixel**, paste your **Pixel ID** (for example, `123456789012345`) and confirm it shows **Valid format**.
+5. Save your revision and click **Publish**.
 
-1. **Generate your Facebook Pixel** from your Meta Ads Manager.
-2. **Copy the full script** provided by Facebook.
-3. In the **Site Editor**, go to the **Insert HTML Snippet** menu.
-4. Paste your Facebook Pixel code in the appropriate section (usually the `<head>` or `<body>` area).
-5. Save and publish the site.
+Sitekick Studio injects the official Meta Pixel script and `<noscript>` fallback on published public pages and updates the page's Content Security Policy automatically. Unpublished previews and authenticated `/workspace` routes never fire live pixels.
 
-This allows you to track visitor behavior, conversions, and ad performance across your site.
+## Connect Meta Pixel in Sitekick CMS
+
+1. Copy your **Pixel ID** from **Meta Events Manager**.
+2. Open **Sitekick Workspace** in WordPress and navigate to **Guided settings** (or open **Integrations → Analytics & custom code**).
+3. Select **Analytics & custom code** in **Setup area** and click **Load current settings**.
+4. Enter your **Meta Pixel ID**.
+   - If you also need custom Meta domain verification meta tags, administrators with the `unfiltered_html` capability can paste them into **Custom head code**.
+5. Click **Prepare settings review**, review the exact changes, and click **Approve and apply these settings**.
+
+Once applied, the Meta Pixel loads automatically on public pages so you can track page views, conversions, and ad performance.
