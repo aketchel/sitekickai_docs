@@ -1,3 +1,7 @@
+---
+description: Choose the correct website and check your plan limits before switching projects.
+---
+
 # Can I Edit Multiple Projects?
 
 Yes. You can work on multiple authorized websites and saved projects within your account's current plan, website-slot limits and credit allowance.

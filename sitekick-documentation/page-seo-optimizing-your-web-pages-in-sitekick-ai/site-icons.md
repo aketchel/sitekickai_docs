@@ -1,9 +1,9 @@
+---
+description: Choose a recognizable site icon and check it in a browser tab.
+---
+
 # Site Icons
 
-Upload your custom favicon by going to:\
-**Site Editor → Appearance → Site Icon**
+A site icon helps visitors recognize your website in a browser tab. Choose a simple, square image that stays clear at small sizes. A 512 × 512 pixel PNG is a useful starting point.
 
-Requirements:
-
-* 512x512px PNG or SVG
-* Will display in browser tabs, mobile home screens, etc.
+If your WordPress dashboard offers **Settings > General > Site Icon**, select the image there. Check the crop, save your changes and open the public page in a new tab to verify the icon. If you cannot find that setting, ask the site administrator which editor controls the icon.

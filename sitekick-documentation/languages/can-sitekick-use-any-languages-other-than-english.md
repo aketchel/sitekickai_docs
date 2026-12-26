@@ -1,10 +1,11 @@
+---
+description: Check which languages your site offers and how visitors can switch languages.
+---
+
 # Can Sitekick use any languages other than English?
 
-Yes! Sitekick supports automatic multilingual translation through **GTranslate**, which is built into the platform.
+Yes. You can write pages in other languages. The languages visitors can select depend on the translations and tools available on your website.
 
-## How It Works
+First, [check the site language](site-language-feature/how-to-configure-site-language.md). Changing that setting does not translate the text you wrote.
 
-1. Navigate to your **Site Editor > Settings > GTranslate**.
-2. Choose the languages you want to offer on your website.
-3. GTranslate uses Google Translate to instantly translate your site into the selected languages.
-4. A language switcher will appear on your website, allowing visitors to select their preferred language.
+If your website uses GTranslate, check its enabled languages and language switcher. Preview a translated page as a visitor. Review navigation, links, forms and important business details in each language before sharing the page.

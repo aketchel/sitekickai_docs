@@ -1,3 +1,7 @@
+---
+description: Check the website slots, credits and features included in your current plan.
+---
+
 # What does your paid subscription include?
 
 Your account's current plan and billing screen are the source for website slots, credits, allowances and included features. CMS offers website generation, ongoing conversational editing, drafts and review, with advanced WordPress tools according to the installation and your permissions.

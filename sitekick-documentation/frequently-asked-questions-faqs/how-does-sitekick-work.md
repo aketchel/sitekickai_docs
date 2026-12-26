@@ -1,3 +1,7 @@
+---
+description: Choose a Sitekick CMS workflow for planning, creating pages or reviewing a whole site.
+---
+
 # How does Sitekick work?
 
 Sign in at [Sitekick CMS](https://cms.sitekick.ai/), select your website and choose the workflow for your task:

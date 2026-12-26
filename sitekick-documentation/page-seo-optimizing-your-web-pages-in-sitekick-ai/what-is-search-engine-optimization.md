@@ -1,3 +1,7 @@
+---
+description: Learn how search engine optimization helps people find relevant pages.
+---
+
 # What is Search Engine Optimization?
 
 Search Engine Optimization or SEO is the process of enhancing your website so that search engines such as Google will more frequently display your business in the search results of users.
