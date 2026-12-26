@@ -18,4 +18,4 @@ In **Whole-site projects**, open the private preview, choose **Review publicatio
 
 ## Change visibility
 
-Use the page's advanced WordPress settings or the visibility controls actually provided by your installed editor to change its publication status. Review affected URLs afterward. Unpublishing one page does not necessarily hide other pages or the entire website, and is separate from cancelling billing, deleting a website or rolling back a release. If you need the whole website taken offline and no site-wide control is available to your account, ask support for the appropriate procedure.
+Use the page's advanced WordPress settings or the visibility controls actually provided by your installed editor to change its publication status. Review affected URLs afterward. Unpublishing one page does not necessarily hide other pages or the entire website, and is separate from [cancelling a subscription](../frequently-asked-questions-faqs/how-can-i-cancel-my-subscription.md), deleting a website or rolling back a release. If you need the whole website taken offline and no site-wide control is available to your account, ask support for the appropriate procedure.
