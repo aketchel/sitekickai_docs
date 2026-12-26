@@ -13,7 +13,7 @@ In case you forgot your password, you may do the following steps to reset your p
 
 <figure><img src="../.gitbook/assets/8031D36E-6E6F-4EF6-8837-2BDF3177ACB8.jpeg" alt=""><figcaption></figcaption></figure>
 
-3. You will be routed to this screen. Click on "**LOSS PASSWORD"**.
+3. On the Log In screen, select **Lost Password?**.
 
 <figure><img src="../.gitbook/assets/25E21BA4-A2AD-48E6-8365-0156D645714A.jpeg" alt=""><figcaption></figcaption></figure>
 
