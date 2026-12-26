@@ -413,7 +413,7 @@ describe("fixture validation", () => {
 });
 
 describe("current repository verification", () => {
-  it("reports the 12 missing-frontmatter articles, 1 hidden article missing description, and gitbook-docs.yaml drift", () => {
+  it("reports the 11 missing-frontmatter articles, 1 hidden article missing description, and gitbook-docs.yaml drift", () => {
     const result = validateDocs({ repoRoot: REPO_ROOT });
     assert.deepEqual(result.contentRoots, ["sitekick-documentation", "sitekick-studio-documentation"]);
 
@@ -424,7 +424,8 @@ describe("current repository verification", () => {
     const missingDesc = result.issues.filter((i) => i.code === "missing-description");
     const drift = result.issues.filter((i) => i.code === "gitbook-config-drift");
 
-    assert.equal(missingFm.length, 12);
+    assert.equal(missingFm.length, 11);
+    assert.equal(result.issues.filter((i) => i.code === "stale-baseline-entry").length, 0);
     assert.equal(missingDesc.length, 1);
     assert.equal(
       missingDesc[0].file,

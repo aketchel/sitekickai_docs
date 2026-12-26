@@ -1,24 +1,32 @@
 ---
 description: >-
-  If you are having issues after connecting your domain to Sitekick AI, please
-  follow the steps below to correct resolve the issue.
-status: legacy
-superseded_by: ../frequently-asked-questions-faqs/how-to-connect-your-domain.md
+  Troubleshoot custom domain connection issues in Sitekick CMS, including TXT
+  verification, expired records, conflicting DNS and HTTPS readiness.
 ---
 
-# Issues Connecting Domain - Google
+# Troubleshooting Domain Connection Issues
 
-If you're having trouble connecting your custom domain to your Sitekick website (e.g., using Google Domains), follow these steps:
+If your domain will not verify or load your Sitekick CMS website, follow [How to Connect your Domain?](../frequently-asked-questions-faqs/how-to-connect-your-domain.md) and check the records at the DNS provider currently managing your domain. This also applies if you previously used Google Domains.
 
-1. **Log into your domain registrar (e.g., Google Domains)**.
-2. Locate the **DNS settings** for the domain you're trying to connect.
-3. In the Sitekick dashboard, under **Site Editor → Domain Settings**, you'll see your DNS records. Copy:
-   * **A Record** pointing to Sitekick’s IP address (e.g., `76.76.21.21`)
-   * Optionally, **CNAME record** for `www` if using subdomains.
-4. Paste these values into your Google Domains DNS records section.
-5. Save and wait up to 24 hours for propagation.
+## TXT verification record not found
+
+- Make sure the TXT name is `_sitekick-verification.<your-domain>`. Some providers append the root domain automatically, so use the appropriate relative name to avoid duplicating the domain.
+- Copy the entire verification value from your current Sitekick setup screen.
+- Confirm you entered the intended hostname without a protocol, path or port.
+- After saving the record, allow DNS time to update before selecting **Verify and connect** again.
+
+## Verification record expired
+
+The verification record is valid for 24 hours. Return to **Your Websites**, request current records using **Get verification record**, update the TXT record with the current value and then retry **Verify and connect**.
+
+## DNS routing is pending
+
+Open **Domain Config** in **Your Websites** to review the required A record for your exact hostname. Confirm that your provider points that host to the A record value displayed by Sitekick, and that conflicting website A or CNAME records for the same host have been reviewed. Do not remove unrelated DNS or email records.
+
+## HTTPS is pending
+
+Sitekick checks DNS routing and HTTPS automatically. A successful ownership check or a connected domain is not yet proof that HTTPS is ready. Allow time for DNS and certificate provisioning, then check the readiness status and visit your website over HTTPS.
 
 ## Still not working?
 
-* Make sure there are no conflicting records (e.g., existing A or CNAME records).
-* Contact our support team if you're stuck
+If the domain still needs review or setup has stopped progressing, contact Sitekick support with your domain name and the current status shown in **Your Websites**. Do not send account passwords or verification credentials to support.

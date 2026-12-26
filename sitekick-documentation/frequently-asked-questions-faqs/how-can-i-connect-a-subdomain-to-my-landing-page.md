@@ -1,46 +1,25 @@
 ---
-description: 'Note: A records are not required for subdomains.'
+description: >-
+  Connect a subdomain to a Sitekick CMS website using the same DNS verification
+  and A record setup as a root domain.
 ---
 
 # How can I connect a subdomain to my landing page?
 
-If you want your Sitekick landing page to appear on a subdomain (like promo.yourdomain.com), here’s how to set that up:
+You can connect a subdomain (such as `promo.example.com`) to a Sitekick CMS website. Use the exact hostname you control and the same ownership verification and DNS setup as a root domain.
 
-Log in to your domain registrar (like GoDaddy, Namecheap, etc.).
+## How subdomain setup works
 
-Go to your domain’s DNS settings.
+1. In **Your Websites**, find the intended website and select **Add Domain** or **Update Domain**.
+2. Enter your full subdomain without a protocol, path or port (for example, `promo.example.com`) and select **Get verification record**.
+3. Add the **TXT** and **A** records displayed by Sitekick at your DNS provider. For `promo.example.com`, the relative A record host is usually `promo`, and the relative TXT record host is usually `_sitekick-verification.promo`. Use the exact values displayed in your account; DNS providers may require relative or full record names.
+4. Select **Verify and connect**. If the TXT record expires after 24 hours, request the current records and update the TXT record.
+5. Open **Domain Config** to review the required A record. Wait for Sitekick to verify DNS and HTTPS, then check that the chosen subdomain loads your website over HTTPS.
 
-Add a new CNAME record with the following details:
-
-Name/Host: The subdomain you want to use (e.g., promo)
-
-Type: CNAME
-
-Value/Points to: Your Sitekick-hosted URL (we’ll provide this in your dashboard or support materials)
-
-Save the record.
-
-⚠️ Important: DNS changes can take up to 24–48 hours to fully update across the internet.
-
-Once connected, your landing page will load directly from the subdomain you’ve chosen.
-
-
-
-NOTE: Instead of `www` for the CNAME record, add the following subdomain value:
-
-
+For complete instructions, see [How to Connect your Domain?](how-to-connect-your-domain.md).
 
 ## CNAME
 
-* _Host_: store (for example). This replaces `www`.
-* _Points to_: s.multiscreensite.com
+Older Design Editor instructions may refer to a CNAME pointing to a different service. For the current Sitekick CMS setup, follow the A record shown in your account instead. Do not add a conflicting CNAME for the same host, and keep unrelated DNS and email records in place.
 
-After configuring the CNAME record for your subdomain, you should have the following CNAME record in your DNS settings:
-
-
-
-<figure><img src="../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
-
-Once done setting up the CNAME records, proceed to publishing your site as usual and assigning the subdomain by [following this guide](how-to-connect-your-domain.md) on how to connect your domain.
-
-_When assigning a subdomain to a site ,`www` does not need to be added, just the subdomain, for example store.domain.com._
+DNS and HTTPS provisioning times vary. If you need help, see [Troubleshooting Domain Connection Issues](../i-encountered-problems-how-do-i-fix-them/issues-connecting-domain-google.md).
