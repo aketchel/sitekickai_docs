@@ -8,6 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 
 # How to Change the Site Background/Color?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Work with Your Sitekick](../working-with-our-ai-site-editor/your-sitekick-conversations.md).
+
 Follow the steps below to change your site's background/color.
 
 1. Open the **Design Editor**.

@@ -8,6 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 
 # How to Change the Navigation Bar Design?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Work with Your Sitekick](../working-with-our-ai-site-editor/your-sitekick-conversations.md).
+
 To change the navigation design, the following steps are needed to be done.
 
 1. In the **Design Editor**, click on the **Header** section.

@@ -8,6 +8,8 @@ superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/site-icons.m
 
 # How to Change the Site Icons?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Site Icons](../page-seo-optimizing-your-web-pages-in-sitekick-ai/site-icons.md).
+
 To change the site icon, follow the steps provided.
 
 To change the site favicon (browser icon):

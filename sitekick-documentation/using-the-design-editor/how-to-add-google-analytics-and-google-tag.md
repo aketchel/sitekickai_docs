@@ -8,6 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 # How to Add Google Analytics & Google Tag?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
+
 1. In the **Site Editor**, go to **Analytics > Google Analytics**.
 2. Enter your **Google Analytics Measurement ID** (e.g., `G-XXXXXXX`).
 3. Enable **Stealth Mode** or optimized loading if desired.

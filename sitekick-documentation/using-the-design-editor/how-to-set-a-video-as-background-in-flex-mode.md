@@ -6,6 +6,8 @@ superseded_by: ../frequently-asked-questions-faqs/can-i-add-videos-to-my-sitekic
 
 # How to Set a Video as Background in Flex Mode?
 
+> **Legacy Design Editor:** This guide covers legacy Flex Mode, not the current CMS. For current editor access, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
+
 If you want to give your website more character, you can set a video as background. Follow the steps below.
 
 1. In the **Design Editor**, select the section you want to apply the background video to.

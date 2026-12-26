@@ -8,6 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 # How to Add a Rule?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
+
 To add a rule for your website, here the simple steps you can follow.
 
 1. From Advanced Editor page, click **“PERSONALIZE”** icon.

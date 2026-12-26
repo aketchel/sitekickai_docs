@@ -8,6 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 # How to Add and Manage Collections?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
+
 ## 📌 How to Add and Manage Collections
 
 Collections allow you to display a group of similar items—like services, team members, products, or testimonials—in a dynamic layout. Here’s how to create and manage them:

@@ -8,6 +8,8 @@ superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-busine
 
 # How to Enable Local Business Schema?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Local Business Schema](../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-business-schema.md).
+
 1. In the **Site Editor**, go to **SEO > Search Appearance > General**.
 2. Under **Organization or Person**, select **Organization**.
 3. Fill in business name, logo, and contact details.

@@ -6,6 +6,8 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 # Where to View and Manage "Form" Responses?
 
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
+
 To view and manage form responses, you need to do the following:
 
 1. Go to the **Site Editor**.

@@ -2,9 +2,13 @@
 description: >-
   In this guide you will learn how to add pop-ups for your site using the Design
   Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add Pop-ups?
+
+> **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
 Follow the steps below to add pop-ups for your website.
 
