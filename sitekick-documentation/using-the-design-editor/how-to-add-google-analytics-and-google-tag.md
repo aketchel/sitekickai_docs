@@ -1,7 +1,5 @@
 ---
-description: >-
-  In this guide, you will learn how to add useful Google Tools such as Google
-  Analytics and Google Tag on your website using Advanced Editor.
+description: Identify the correct Google tag for an older website and check for duplicate events.
 status: legacy
 superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
@@ -10,11 +8,8 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 > **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
-1. In the **Site Editor**, go to **Analytics > Google Analytics**.
-2. Enter your **Google Analytics Measurement ID** (e.g., `G-XXXXXXX`).
-3. Enable **Stealth Mode** or optimized loading if desired.
-4. Save changes.
+Before you add a Google tag, confirm which account manages tracking for the published domain. A Google Analytics measurement ID starts with `G-`. A Google Tag Manager container ID starts with `GTM-`.
 
-_For advanced tracking:_
+If your legacy site has a measurement ID field, use the web data stream's measurement ID there. If the site already uses a tag manager, ask its administrator to check the container first. Installing the same tag twice can inflate page views.
 
-* You can manually insert your **Google Tag Manager** script into the header using the **Insert Headers and Footers** plugin (pre-installed).
+After saving an authorized change, [verify the page view](../website-analytics/using-website-analytics.md).

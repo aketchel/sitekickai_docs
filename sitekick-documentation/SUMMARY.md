@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Frequently Asked Questions(FAQ's)](README.md)
+* [Frequently Asked Questions (FAQs)](README.md)
   * [What does Sitekick AI do?](frequently-asked-questions-faqs/what-does-sitekick-ai-do.md)
   * [How does Sitekick work?](frequently-asked-questions-faqs/how-does-sitekick-work.md)
   * [Does Sitekick have a free trial?](frequently-asked-questions-faqs/does-sitekick-have-a-free-trial.md)

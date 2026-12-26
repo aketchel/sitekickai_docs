@@ -1,7 +1,5 @@
 ---
-description: >-
-  In this guide, you will learn how to Enable Local Business Schema for your
-  website using the Site Editor.
+description: Check which business information an older site publishes as structured data.
 status: legacy
 superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-business-schema.md
 ---
@@ -10,7 +8,4 @@ superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-busine
 
 > **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Local Business Schema](../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-business-schema.md).
 
-1. In the **Site Editor**, go to **SEO > Search Appearance > General**.
-2. Under **Organization or Person**, select **Organization**.
-3. Fill in business name, logo, and contact details.
-4. Our SEO system will auto-generate Local Business Schema for Google.
+An older site's organization settings may supply a name and logo without publishing a business location. Check the structured data on the public page before changing the settings. If the location is missing, ask the administrator which SEO tool manages it.

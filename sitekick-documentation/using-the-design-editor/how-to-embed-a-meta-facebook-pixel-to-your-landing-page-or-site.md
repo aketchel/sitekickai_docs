@@ -1,7 +1,5 @@
 ---
-description: >-
-  In this guide, you will learn how to add or imbed Facebook Pixel into your
-  landing page.
+description: Check the intended Meta pixel and verify a page view on an older website.
 status: legacy
 superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
@@ -10,16 +8,10 @@ superseded_by: ../working-with-our-ai-site-editor/README.md
 
 > **Legacy Design Editor:** This guide covers the legacy Design Editor. For the current Sitekick CMS, see [Working with our AI Site Editor](../working-with-our-ai-site-editor/README.md).
 
-You can add Facebook Tracking Pixels to your responsive site to track events. Create your Facebook Tracking Pixel code in the [Facebook Pixel tab](https://www.facebook.com/business/url/?href=https%3A%2F%2Fwww.facebook.com%2Fads%2Fmanager%2Fpixel%2Ffacebook_pixel\&cmsid=952192354843755\&creative=link\&creative_detail=advertiser-help-center\&create_type\&destination_cms_id\&orig_http_referrer=https%3A%2F%2Fhelp.dudamobile.com%2Fhc%2Fen-us%2Farticles%2F221092607-How-to-track-Contact-Form-conversions).
-
 ## Add Facebook Tracking Pixel
 
-To embed a Facebook Pixel:
+1. Open [Meta Events Manager](https://www.facebook.com/events_manager2/) with permission to manage the intended data source. Confirm the pixel ID with your site administrator.
+2. Check whether a site integration or tag manager already loads that pixel. If it is missing, follow Meta's installation instructions for the integration your site uses. Confirm consent settings before publishing.
+3. Use **Test Events** to check one public page visit with tracking consent. Look for a single page view under the intended data source.
 
-1. **Generate your Facebook Pixel** from your Meta Ads Manager.
-2. **Copy the full script** provided by Facebook.
-3. In the **Site Editor**, go to the **Insert HTML Snippet** menu.
-4. Paste your Facebook Pixel code in the appropriate section (usually the `<head>` or `<body>` area).
-5. Save and publish the site.
-
-This allows you to track visitor behavior, conversions, and ad performance across your site.
+Keep private page details and form contents out of tracking events.

@@ -1,17 +1,9 @@
 ---
-description: This guide is for the Multiple Language feature
+description: Confirm the source language before offering translations to visitors.
 ---
 
 # How to select the default language?
 
-This guide is for the **Multiple-Language Feature**.
+Choose the language used for your original page content. If you manage the WordPress dashboard, follow [How to configure site language](../site-language-feature/how-to-configure-site-language.md).
 
-To manually set the default language of your site:
-
-1. Go to the **Site Editor**.
-2. In the left panel, click **Pages**, then select **Add site languages** or **Manage site languages**.
-3. Next to the current default language, click **Change**, and select a new default language.
-
-> ⚠️ **Important:**\
-> The default language must be selected _before_ adding additional languages. Once you've added other languages, you cannot change the default language.\
-> All new content must be created in the default language and then translated into others using the **Multiple-Language Feature**.
+Check the translation tool's source language separately. If it differs from the language of your original content, ask the administrator to review the existing translations before changing it. Test the primary language and one translated page after any change.

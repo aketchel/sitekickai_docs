@@ -1,24 +1,14 @@
 ---
-description: >-
-  Website Analytics can give you a detailed breakdown of your Website Traffic by
-  category such as Date, Content Date, Engagement, Traffic Sources, Device used,
-  and GeoLocation of Visitors.
+description: Verify event tracking on an older website without sending visitor details.
 status: legacy
 ---
 
 # Advanced Analytics - Detailed Breakdown
 
-You can access the advanced Analytics by following the Steps below&#x20;
+Start with [a single page view](using-website-analytics.md). Once you know which property receives the event, test one action at a time.
 
-If you’re ready for more powerful tracking:
+1. Choose an action, such as a click on a public navigation link. Ask the site administrator which event name to expect.
+2. Use the configured tag manager's preview tool or the analytics provider's event debugger. Perform the action once with analytics consent enabled.
+3. Look for one matching event and check that its parameters exclude personal details, form contents and private URLs.
 
-* Enable **Advanced Mode** in the Analytics tab.
-* Add your **Google Tag Manager (GTM)** ID.
-* This allows you to track:
-  * Click events
-  * Scroll depth
-  * Form submissions
-  * Custom conversions
-
-Our system automatically injects these through **CAOS** so you don’t have to edit code.
-
+If the event is missing, check its trigger and consent requirements before adding a new tag. Tracking a click does not establish that a form was submitted successfully.

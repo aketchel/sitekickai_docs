@@ -1,30 +1,13 @@
 ---
-description: >-
-  Local Business Schema is a structured code that tells Google and Search Engine
-  what your business is about. This is an important factor for ranking specially
-  if you are targetting locally.
+description: Check the business details that search engines can read on your published website.
 ---
 
 # Local Business Schema
 
-Local Business Schema was created by Search Engines to better understand and display data to the public. Schema is important as this shares data that is important for ranking such as:
+LocalBusiness structured data describes a business location to search engines. Before adding markup, check what your published page already contains.
 
-* Business Type/Industry
-* Name of your business
-* Business Address
-* Business Contact Information
-* Business Logo
+1. Enter the public page URL in Google's [Rich Results Test](https://search.google.com/test/rich-results).
+2. Compare the business name, category, public address, phone number and opening hours with the details visible on that page. Keep private contact and home address information out of public markup.
+3. If information is missing or out of date, ask the site administrator which theme, plugin or site setting supplies it. Correct that source and check the published page again.
 
-Such are only examples of information that is available in the schema.&#x20;
-
-In Sitekick AI you have the option to manage your Local Business Schema in your Site Editor:
-
-Schema markup tells Google what your business does. Sitekick automatically:
-
-* Adds LocalBusiness Schema for your industry
-* Includes business name, phone number, address, and hours
-
-You can customize this via:\
-**Site Editor → SEO Settings → Local Schema**
-
-This helps you appear in the “Local Pack” on Google Maps.
+Valid markup helps search engines interpret a page. It does not guarantee a particular ranking or map listing.

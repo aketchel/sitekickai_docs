@@ -1,18 +1,11 @@
 ---
-description: This guide is for the Multiple Language feature
+description: Add a visitor language to a site that uses GTranslate and check the result.
 ---
 
 # How to add a new language?
 
-To add additional languages to your site using the **Multiple-Language Feature**:
+1. Confirm the site's [primary language](../site-language-feature/how-to-configure-site-language.md). Keep it selected while you add a visitor language.
+2. If your site uses GTranslate and you manage its settings, open **Settings > GTranslate** in WordPress. Select the additional language and save your changes.
+3. Open the site as a visitor and use the language switcher. Check a heading, a navigation link and a button on both desktop and mobile.
 
-1. In the **Site Editor**, go to **Settings** > **GTranslate**.
-2. Under the **Languages** section, click **Add Language**.
-3. Select the desired language from the list.
-4. Click **Save**.
-
-Once a new language is added, a duplicate version of each page will be created, which you can translate either manually or automatically using the built-in **GTranslate** feature.
-
-> 💡 **Tip:**\
-> You can switch between languages at any time using the language switcher embedded in your site’s header or footer. You can also edit each language version individually in the **Design Editor**.
-
+If you need to edit each translation separately, ask your site administrator which translation tools are available. Enabling a language switcher does not necessarily create editable copies of your pages.

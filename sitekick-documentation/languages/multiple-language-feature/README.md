@@ -1,13 +1,11 @@
 ---
-description: >-
-  Translating your site into multiple languages can help you reach a larger
-  audience. You can do this using the Multiple-Language feature.
+description: Check which visitor languages your website supports.
 ---
 
 # Multiple-Language feature
 
-This feature allows you to select a default language, add your preferred languages, or use the free Google Translate feature built-in to the editor.
+Your site's primary language and the languages visitors can choose are separate settings.
 
 ## What languages are offered?
 
-**The languages offered include** Dutch, Italian, English, Turkish, English (UK), Portuguese, French, Spanish (LATAM), German, Spanish (Spain), Polish, Finnish, Latvian, Lithuanian, Arabic, Swedish, Icelandic, Norwegian, Danish, Hebrew, Russian, Catalan, Romanian, Chinese (Traditional), Chinese (Simplified), Greek, Korean, Vietnamese, Indonesian.
+The available languages depend on your website's translation tool. Check its language list before promising a translation to visitors. If you use GTranslate, follow [How to add a new language](how-to-add-a-new-language.md).
