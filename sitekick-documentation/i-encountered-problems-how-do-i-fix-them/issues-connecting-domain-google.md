@@ -16,7 +16,7 @@ If you're having trouble connecting your custom domain to your Sitekick website 
 4. Paste these values into your Google Domains DNS records section.
 5. Save and wait up to 24 hours for propagation.
 
-**Still not working?**
+## Still not working?
 
 * Make sure there are no conflicting records (e.g., existing A or CNAME records).
 * Contact our support team if you're stuck

@@ -2,7 +2,7 @@
 
 Yes! Sitekick supports automatic multilingual translation through **GTranslate**, which is built into the platform.
 
-**How It Works:**
+## How It Works
 
 1. Navigate to your **Site Editor > Settings > GTranslate**.
 2. Choose the languages you want to offer on your website.

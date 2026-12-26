@@ -2,7 +2,7 @@
 
 Configuring the language for your live website involves two steps:
 
-**Step 1: Set the Default Language for Your Site**
+## Step 1: Set the Default Language for Your Site
 
 1. Go to the **Site Editor.**
 2. Click **Settings > General**.
@@ -11,7 +11,7 @@ Configuring the language for your live website involves two steps:
 
 > This sets the primary language metadata for your site.
 
-**Step 2: Enable Multilingual Options with GTranslate**
+## Step 2: Enable Multilingual Options with GTranslate
 
 1. Navigate to **Settings > GTranslate**.
 2. Choose which additional languages you want to offer.

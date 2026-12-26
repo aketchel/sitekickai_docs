@@ -1,6 +1,6 @@
 # Image Resolution and Alt Text
 
-**Image Resolution and Alt Text**
+## Image Resolution and Alt Text
 
 * Use images under **1500px wide** for optimal speed.
 * Add **Alt Text** under **Design Editor  → Image Settings**
