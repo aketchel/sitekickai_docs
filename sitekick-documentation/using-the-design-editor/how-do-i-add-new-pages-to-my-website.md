@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to add new pages to your website.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/how-do-i-generate-pages-for-my-site.md
 ---
 
 # How do I Add New Pages to My Website?

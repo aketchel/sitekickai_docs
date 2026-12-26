@@ -1,5 +1,7 @@
 ---
 description: Learn how to setup an ecommerce store with your Sitekick AI account.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # Can I setup e-commerce with my Sitekick AI website or landing page?

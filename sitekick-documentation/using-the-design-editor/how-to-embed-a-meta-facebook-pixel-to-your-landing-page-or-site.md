@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to add or imbed Facebook Pixel into your
   landing page.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to embed a Meta (Facebook) Pixel to your Landing Page or Site

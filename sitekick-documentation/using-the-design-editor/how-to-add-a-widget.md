@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn how to add a widget on your website.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add a Widget?

@@ -1,5 +1,7 @@
 ---
 description: In this guide, you will learn where to view and manage form responses.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # Where to View and Manage "Form" Responses?

@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to change the site icons on your website
   using Advanced Editor.
+status: legacy
+superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/site-icons.md
 ---
 
 # How to Change the Site Icons?

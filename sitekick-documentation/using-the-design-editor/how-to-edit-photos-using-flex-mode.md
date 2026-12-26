@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to edit photos on your website using Flex
   Mode.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/how-can-i-change-the-logos-images-on-the-page.md
 ---
 
 # How to Edit Photos Using Flex Mode?

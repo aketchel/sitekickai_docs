@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn about Advanced Grids and how to add them to your
   site.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/README.md
 ---
 
 # How to Add an Advanced Grid?

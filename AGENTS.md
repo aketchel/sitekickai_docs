@@ -18,6 +18,13 @@ Each product has its own `README.md` landing page and `SUMMARY.md` navigation tr
 - Follow the existing Markdown and GitBook-compatible schemas and block structure. Do not introduce blocks that the Sitekick renderer cannot handle.
 - Preserve existing `gitbook-docs.yaml`, `.gitbook/`, and other sync metadata until the integration is explicitly retired. Moving away from GitBook does not itself authorize deleting that metadata.
 
+### Legacy documentation metadata
+
+- Set `status: legacy` in the YAML frontmatter of any article that describes a retired editor, integration, or workflow (including the retired Design Editor, Flex Mode, Image Picker, Advanced Grid, Collections, Google Domains, and CAOS).
+- When a current WordPress or Sitekick CMS guide replaces a legacy article, also set `superseded_by` to the relative Markdown path of the replacement within the same content root (for example, `superseded_by: ../working-with-our-ai-site-editor/review-publish-and-recover.md`).
+- Do not delete legacy articles or change their `SUMMARY.md` slugs; existing accounts still rely on those URLs, and Sitekick uses `status: legacy` and `superseded_by` to demote them in search/MCP and render a legacy notice banner linking to the replacement.
+- The Sitekick sync pipeline rejects non-legacy pages that reference retired editor workflows unless they are classified with `status: legacy`.
+
 ## Review and publishing
 
 - Create changes on a feature branch from the latest `origin/develop` and open a pull request to `develop`. Consolidate qualified changes in one normal release pull request from `develop` to `main`.

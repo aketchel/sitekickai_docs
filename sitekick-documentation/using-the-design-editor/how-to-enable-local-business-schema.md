@@ -2,6 +2,8 @@
 description: >-
   In this guide, you will learn how to Enable Local Business Schema for your
   website using the Site Editor.
+status: legacy
+superseded_by: ../page-seo-optimizing-your-web-pages-in-sitekick-ai/local-business-schema.md
 ---
 
 # How to Enable Local Business Schema?

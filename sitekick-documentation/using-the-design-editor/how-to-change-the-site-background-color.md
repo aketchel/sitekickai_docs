@@ -2,6 +2,8 @@
 description: >-
   In this guide you will learn how to change the site's background/color using
   the Advanced Editor.
+status: legacy
+superseded_by: ../working-with-our-ai-site-editor/your-sitekick-conversations.md
 ---
 
 # How to Change the Site Background/Color?
