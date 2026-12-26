@@ -1,19 +1,15 @@
 ---
-description: >-
-  In this guide, you will learn how change logos/images in your website using
-  the Design Editor.
+description: Replace a page image and review the result before applying it to a published page.
 ---
 
 # How Can I Change the Logos/Images on the Page?
 
-You can easily swap out logos or images directly in the Design Editor. Here's how:
+1. Open the intended website, choose **Pages** and select **Open page**.
+2. In **Preview & edit**, choose **Load page preview** and select the image you want to replace.
+3. Choose **Refine selected layout or replace a library image** and describe the replacement.
+4. Select **Prepare selected-element alternative**. When the job is ready, choose **Refresh alternative** and compare the current page with the alternative.
+5. Check the image crop and [alternative text](../page-seo-optimizing-your-web-pages-in-sitekick-ai/image-resolution-and-alt-text.md). Use **Toggle mobile preview** to check smaller screens.
 
-1. **Log in to your Site Editor**.
-2. From the dashboard, click **Design Editor** to launch the visual builder.
-3. Click on the logo or image you want to change.
-4. In the **left panel**, under “Content,” click **Choose Image**.
-5. Either upload a new image or select one from your media library.
-6. Adjust sizing, alignment, and other settings as needed.
-7. Click **Update** to save your changes.
+If the logo belongs to a shared header, first confirm which pages use it. A change to a shared element can affect more than one page.
 
-> ✅ Tip: For the logo, you can also go to `Site Settings` > `Site Identity` to upload your primary and favicon logo across the entire site.
+[Review the change in Activity](review-publish-and-recover.md) before approving it. Applying an edit to a published page can change what visitors see immediately.
