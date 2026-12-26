@@ -8,7 +8,7 @@ description: >-
 
 _In case you are wondering what a Meta Title and a Meta Description look like, here is a sample below:_<br>
 
-<figure><img src="../.gitbook/assets/image (224).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (224).png" alt="Sample Google result for Sitekick showing the title AI landing page builder and its description."><figcaption></figcaption></figure>
 
 **Meta Title:** AI landing page builder
 
