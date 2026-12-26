@@ -20,8 +20,8 @@ Each product has its own `README.md` landing page and `SUMMARY.md` navigation tr
 
 ## Review and publishing
 
-- Create changes on a feature branch from the latest `origin/main` and open a pull request to `main`.
-- Validate `SUMMARY.md` targets, relative links, frontmatter, and asset references before merging.
+- Create changes on a feature branch from the latest `origin/develop` and open a pull request to `develop`. Consolidate qualified changes in one normal release pull request from `develop` to `main`.
+- Run `node scripts/validate-docs.mjs` locally (requires Node.js 24 with no package installation) before pushing to validate `SUMMARY.md` targets, orphaned articles, relative links, heading anchors, image assets, YAML frontmatter, UTF-8 encoding, and `gitbook-docs.yaml` alignment. The same command runs automatically in GitHub Actions (`.github/workflows/validate-docs.yml`) on pull requests targeting `main` and pushes to `main`.
 - When the Sitekick application checkout is available, run `npm run docs:sync`, build the docs, and check affected pages in the Sitekick preview. Changes to content roots must also update `shared/docs/sources.js` and relevant generator tests in that application.
 - The website's rebuild/release workflow publishes generated output. A commit to this repository alone is not evidence that the live site has updated; verify the deployed pages after release.
 - Use GitHub diffs and Sitekick previews for review. A GitBook account, import, change request, or preview link is not a required gate.
