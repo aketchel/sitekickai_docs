@@ -18,4 +18,8 @@ In **Whole-site projects**, open the private preview, choose **Review publicatio
 
 ## Change visibility
 
-Use the page's advanced WordPress settings or the visibility controls actually provided by your installed editor to change its publication status. Review affected URLs afterward. Unpublishing one page does not necessarily hide other pages or the entire website, and is separate from [cancelling a subscription](../frequently-asked-questions-faqs/how-can-i-cancel-my-subscription.md), deleting a website or rolling back a release. If you need the whole website taken offline and no site-wide control is available to your account, ask support for the appropriate procedure.
+**To hide one page**, change its publication status in the page's advanced WordPress settings or your editor's visibility controls. Check the affected URLs afterward. Other published pages can remain visible.
+
+**To take the whole website offline**, open **Your Websites** and choose [Archive](how-do-i-delete-a-website.md#archive-a-website). Archiving keeps the site's content and domains so you can restore it later. The site still uses a website slot. If Archive is unavailable, contact support.
+
+Neither action rolls back a release or cancels your subscription. To stop renewal, [cancel your subscription](../frequently-asked-questions-faqs/how-can-i-cancel-my-subscription.md).
